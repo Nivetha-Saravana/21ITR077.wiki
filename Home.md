@@ -37,7 +37,8 @@ give git init to initialize an empty Git repository
 
 8)Now make a change in the text file and put that to the new branch
 
-![image](https://github.com/Nive77/21ITR077/assets/118598936/38cfd3a4-e416-486f-b64f-388a4fabb142
+![image](https://github.com/Nive77/21ITR077/assets/118598936/96a1b61c-978e-4eb9-889c-9ad502f8b859)
+
 
 
 
